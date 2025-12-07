@@ -1,0 +1,40 @@
+/* Default Theme Styles */
+.theme-default {
+  --theme-accent: #6366f1;
+  --theme-accent-hover: #4f46e5;
+  --theme-header-bg: var(--theme-accent);
+  --theme-header-text: #ffffff;
+  --theme-footer-bg: var(--theme-accent);
+  --theme-footer-text: #ffffff;
+  --theme-sidebar-bg: #f9fafb;
+  --theme-content-bg: #ffffff;
+  --theme-text: #111827;
+  --theme-text-muted: #6b7280;
+}
+
+.theme-default .theme-header {
+  background-color: var(--theme-header-bg);
+  color: var(--theme-header-text);
+}
+
+.theme-default .theme-footer {
+  background-color: var(--theme-footer-bg);
+  color: var(--theme-footer-text);
+}
+
+.theme-default .theme-sidebar {
+  background-color: var(--theme-sidebar-bg);
+}
+
+.theme-default .theme-content {
+  background-color: var(--theme-content-bg);
+  color: var(--theme-text);
+}
+
+.theme-default .theme-link {
+  color: var(--theme-accent);
+}
+
+.theme-default .theme-link:hover {
+  color: var(--theme-accent-hover);
+}

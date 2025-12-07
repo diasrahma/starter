@@ -1,0 +1,31 @@
+/* Minimal Theme Styles */
+.theme-minimal {
+  --theme-accent: #6366f1;
+  --theme-accent-hover: #4f46e5;
+  --theme-bg: #fafafa;
+  --theme-card-bg: #ffffff;
+  --theme-border: #e4e4e7;
+  --theme-text: #18181b;
+  --theme-text-muted: #71717a;
+}
+
+.theme-minimal .theme-header h1 {
+  color: var(--theme-text);
+}
+
+.theme-minimal .theme-accent-text {
+  color: var(--theme-accent);
+}
+
+.theme-minimal .theme-link {
+  color: var(--theme-text-muted);
+  transition: color 0.2s;
+}
+
+.theme-minimal .theme-link:hover {
+  color: var(--theme-text);
+}
+
+.theme-minimal .theme-footer {
+  color: var(--theme-text-muted);
+}

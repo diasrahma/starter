@@ -1,0 +1,7 @@
+{
+  "accentColor": {
+    "type": "color",
+    "label": "Accent Color",
+    "default": "#6366f1"
+  }
+}
